@@ -12,6 +12,11 @@
     "react-router-dom": "^5.1.2",
     "react-scripts": "3.4.1"
   },
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "node-forge": "^1.4.3",
+    "http-proxy-middleware": "^2.0.12"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
